@@ -5,10 +5,8 @@ Create a data reader
 
 - **select: list of strings (optional)**  
     A list of the names of the columns to return from the dataset, the default is all columns
-
-**from_path: string**
-
-The path to the data
+- **from_path: string**  
+    The path to the data
 
 **where: callable (optional)**
 
