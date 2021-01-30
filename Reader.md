@@ -3,7 +3,7 @@
 Create a data reader
 ### PARAMETERS
 
-- **select: list of strings (optional)**
+- **select: list of strings (optional)**  
     A list of the names of the columns to return from the dataset, the default is all columns
 
 **from_path: string**
